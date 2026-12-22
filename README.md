@@ -1,7 +1,6 @@
-md
 <!-- ===================================================== -->
-<!--             SIROJJIDDIN - GITHUB PROFILE              -->
-<!--             FUTURISTIC TERMINAL EDITION               -->
+<!-- SIROJJIDDIN - GITHUB PROFILE -->
+<!-- FUTURISTIC TERMINAL EDITION -->
 <!-- ===================================================== -->
 
 <div align="center">
@@ -12,12 +11,12 @@ md
 
 <br/>
 
-**ERGashev SIROJJIDDIN**
+# ERGASHEV SIROJJIDDIN
 
-`Python Developer` • `Backend Developer` • `Frontend Developer`
+### `PYTHON DEVELOPER` • `BACKEND DEVELOPER` • `FRONTEND DEVELOPER`
 
 [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/Sirojjiddin708)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-000000?style=for-the-badge&logo=telegram&logoColor=00FF9C)](https://t.me/REPLACE_USERNAME)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-000000?style=for-the-badge&logo=telegram&logoColor=00FF9C)](https://t.me/uzbekcha_mafia_bot)
 [![Profile Views](https://komarev.com/ghpvc/?username=Sirojjiddin708&style=for-the-badge&color=00FF9C&label=PROFILE+VIEWS)](https://github.com/Sirojjiddin708)
 
 </div>
@@ -34,6 +33,7 @@ class Developer:
         self.username = "Sirojjiddin708"
         self.role = "Python Developer"
         self.location = "Uzbekistan"
+
         self.languages = [
             "Python",
             "C++",
@@ -41,8 +41,7 @@ class Developer:
             "TypeScript"
         ]
 
-    def interests(self):
-        return [
+        self.focus = [
             "Backend Development",
             "Telegram Bots",
             "Mini Applications",
@@ -67,24 +66,28 @@ me = Developer()
 
 <div align="center">
 
-### LANGUAGES
+### `PROGRAMMING LANGUAGES`
 
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=dark" />
 
-### FRAMEWORKS & TOOLS
+### `FRAMEWORKS & DATABASES`
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode,linux&theme=dark" />
 
 </div>
 
-**Main technologies:**
+### `MAIN TECHNOLOGIES`
 
-- Python — Backend development
-- Aiogram — Telegram bot development
-- PostgreSQL — Database management
-- HTML & CSS — Web interfaces
-- PyQt5 — Desktop applications
-- Git & GitHub — Version control
+| Technology | Usage |
+|:---|:---|
+| Python | Backend Development |
+| Aiogram | Telegram Bot Development |
+| PostgreSQL | Database Management |
+| HTML & CSS | Web Interfaces |
+| JavaScript | Interactive Applications |
+| TypeScript | Frontend Development |
+| PyQt5 | Desktop Applications |
+| Git & GitHub | Version Control |
 
 ---
 
@@ -92,23 +95,31 @@ me = Developer()
 
 <div align="center">
 
-### [ANIDOOM BOT](https://github.com/Sirojjiddin708)
+### `01. ANIDOOM BOT`
 
-<img src="https://img.shields.io/badge/PROJECT-ANIME_PLATFORM-00FF9C?style=for-the-badge&labelColor=101010"/>
+<img src="https://img.shields.io/badge/ANIME-PLATFORM-00FF9C?style=for-the-badge&labelColor=101010"/>
 
-**EN:** Telegram Anime Bot & Mini App.
+**Telegram Anime Bot & Mini App**
+
+**EN:** An anime platform featuring catalog browsing, search, favorites, ratings and PostgreSQL integration.
 
 **UZ:** Anime katalogi, qidiruv, sevimlilar, reytinglar va PostgreSQL integratsiyasiga ega platforma.
 
+[VIEW GITHUB PROFILE](https://github.com/Sirojjiddin708)
+
 <br/>
 
-### [MAHALLA MAFIA](https://github.com/Sirojjiddin708)
+### `02. MAHALLA MAFIA`
 
-<img src="https://img.shields.io/badge/PROJECT-TELEGRAM_GAME-00FF9C?style=for-the-badge&labelColor=101010"/>
+<img src="https://img.shields.io/badge/TELEGRAM-GAME-00FF9C?style=for-the-badge&labelColor=101010"/>
 
-**EN:** Uzbek-themed Social Deduction Game.
+**Uzbek Social Deduction Game**
+
+**EN:** An Uzbek-themed social deduction game featuring unique characters, professions, special abilities and interactive gameplay.
 
 **UZ:** Milliy obrazlar, kasblar, maxsus qobiliyatlar va interaktiv o'yin mexanikalariga ega Mafia loyihasi.
+
+[PLAY MAHALLA MAFIA](https://t.me/uzbekcha_mafia_bot)
 
 </div>
 
@@ -118,11 +129,11 @@ me = Developer()
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sirojjiddin708&show_icons=true&theme=chartreuse-dark&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sirojjiddin708&show_icons=true&theme=chartreuse-dark&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sirojjiddin708&layout=compact&theme=chartreuse-dark&bg_color=0D1117&title_color=00FF9C&text_color=FFFFFF&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sirojjiddin708&layout=compact&theme=chartreuse-dark&bg_color=0D1117&title_color=00FF9C&text_color=FFFFFF&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sirojjiddin708&theme=dark&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&hide_border=true" />
 
@@ -143,15 +154,17 @@ me = Developer()
 ## `06 // CURRENTLY WORKING ON`
 
 ```bash
-$ developer --status
-
-[+] Building Telegram Bots
-[+] Developing MAHALLA MAFIA
-[+] Exploring Backend Technologies
-[+] Creating Interactive Applications
-[+] Learning New Technologies
-
-[STATUS] ALWAYS BUILDING...
+┌──[ SIROJJIDDIN@DEVELOPER ]
+│
+├── $ developer --status
+│
+├── [+] Building Telegram Bots
+├── [+] Developing MAHALLA MAFIA
+├── [+] Exploring Backend Technologies
+├── [+] Creating Interactive Applications
+├── [+] Learning New Technologies
+│
+└── [STATUS] ALWAYS BUILDING...
 ```
 
 **EN:** Always learning, experimenting and turning ideas into working products.
@@ -160,7 +173,24 @@ $ developer --status
 
 ---
 
-## `07 // CONNECT WITH ME`
+## `07 // DEVELOPER PHILOSOPHY`
+
+<div align="center">
+
+```text
+> THINK DIFFERENTLY
+> WRITE CLEAN CODE
+> BUILD USEFUL PRODUCTS
+> NEVER STOP LEARNING
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1000&color=00FF9C&center=true&vCenter=true&width=550&lines=Ideas+become+reality+through+code.;Every+line+of+code+has+a+purpose.;Keep+learning.+Keep+building." />
+
+</div>
+
+---
+
+## `08 // CONNECT WITH ME`
 
 <div align="center">
 
@@ -168,26 +198,26 @@ $ developer --status
 <img src="https://img.shields.io/badge/GITHUB-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<a href="https://t.me/REPLACE_USERNAME">
+<a href="https://t.me/uzbekcha_mafia_bot">
 <img src="https://img.shields.io/badge/TELEGRAM-00FF9C?style=for-the-badge&logo=telegram&logoColor=black"/>
 </a>
 
 <br/><br/>
 
+**EN:** Let's build something great together!
+
+**UZ:** Keling, birgalikda ajoyib loyihalar yaratamiz!
+
 ### `THINK • CODE • CREATE`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:003B2B,100:050505&height=100&section=footer"/>
-
 </div>
-```
 
 ---
 
-**Muhim: GitHub'ga joylashdan oldin 3 ta narsani almashtir:**
+<div align="center">
 
-1. `REPLACE_USERNAME` — Telegram username'ing.
-2. `ANIDOOM BOT` va `MAHALLA MAFIA` havolalari — haqiqiy repository manzillari.
-3. `Sirojjiddin708` — GitHub username'ing to‘g‘riligini tekshir.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:003B2B,100:050505&height=120&section=footer&animation=fadeIn" width="100%"/>
 
-**Yana bir muhim jihat:** README statistikasi tashqi xizmatlar orqali yuklanadi. Agar GitHub statistikasi chiqmasa, username va tashqi servis holatini tekshirish kerak. Contribution grafigi ham GitHub'dagi haqiqiy faollikka bog‘liq.
+</div>
 
+<!-- END OF README -->
