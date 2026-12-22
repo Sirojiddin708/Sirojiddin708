@@ -1,4 +1,4 @@
-```md
+md
 <!-- ===================================================== -->
 <!--             SIROJJIDDIN - GITHUB PROFILE              -->
 <!--             FUTURISTIC TERMINAL EDITION               -->
