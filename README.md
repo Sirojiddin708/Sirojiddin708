@@ -1,20 +1,14 @@
  <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,50:064e3b,100:00ff9d&text=SIROJJIDDIN&fontColor=ffffff&fontSize=58&fontAlignY=45&animation=fadeIn&stroke=00ff9d" width="100%"/>
-
-# ERGASHEV SIROJJIDDIN
-
-### `Python Developer` | `Backend & Frontend Developer`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Python+Developer;Backend+%26+Frontend+Development;Building+Telegram+Bots+%26+Mini+Apps;Turning+Ideas+Into+Reality"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sirojjiddin708-0d1117?style=for-the-badge&logo=github&logoColor=00ff9d)](https://github.com/Sirojjiddin708)
-[![Telegram](https://img.shields.io/badge/Telegram-ANIDOOM_BOT-0d1117?style=for-the-badge&logo=telegram&logoColor=00ff9d)](https://t.me/anidoom_bot)
-
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:020617,50:064e3b,100:00ff9d&text=SIROJJIDDIN&fontColor=ffffff&fontSize=55&fontAlignY=50&animation=fadeIn&stroke=00ff9d" width="100%"/>
+<h1>ERGASHEV SIROJJIDDIN</h1>
+<h3>Python Developer | Backend & Frontend Developer</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=550&lines=Python+Developer;Backend+%26+Frontend+Development;Building+Telegram+Bots+%26+Mini+Apps;Turning+Ideas+Into+Reality"/>
+<br/><br/>
+<a href="https://github.com/Sirojjiddin708"><img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github&logoColor=00ff9d"/></a>
+<a href="https://t.me/ergashevku"><img src="https://img.shields.io/badge/Telegram-Contact-0d1117?style=for-the-badge&logo=telegram&logoColor=00ff9d"/></a>
+<a href="https://t.me/anidoom_bot"><img src="https://img.shields.io/badge/ANIDOOM-BOT-0d1117?style=for-the-badge&logo=telegram&logoColor=00ff9d"/></a>
+<br/><br/>
 <img src="https://komarev.com/ghpvc/?username=Sirojjiddin708&style=for-the-badge&color=00ff9d&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
@@ -36,7 +30,7 @@ class Developer:
             "Web Applications"
         ]
 
-        self.languages = [
+        self.technologies = [
             "Python",
             "C++",
             "HTML",
@@ -51,23 +45,23 @@ Hello! I'm **Sirojjiddin**, a developer interested in building useful digital pr
 
 I work with Python for backend development and HTML & CSS for frontend interfaces.
 
-I enjoy creating Telegram bots, Mini Apps, web applications and exploring new technologies.
+I enjoy creating Telegram bots, Mini Apps and web applications.
 
 ---
 
 ## `02` / TECH STACK
 
-### ⚡ Programming Languages
+### ⚡ Core Technologies
 
-<p>
+<div align="left">
 <img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark" />
-</p>
+</div>
 
 ### ⚙️ Backend Development
 
-<p>
+<div align="left">
 <img src="https://skillicons.dev/icons?i=python,postgresql&theme=dark" />
-</p>
+</div>
 
 - Python
 - Aiogram
@@ -77,23 +71,21 @@ I enjoy creating Telegram bots, Mini Apps, web applications and exploring new te
 
 ### 🎨 Frontend Development
 
-<p>
+<div align="left">
 <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-</p>
+</div>
 
 - HTML5
 - CSS3
-- Responsive Web Design
-- Custom Web Interfaces
 
 ### 🛠️ Tools & Technologies
 
-<p>
+<div align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-</p>
+</div>
 
 - Git & GitHub
-- VS Code
+- Visual Studio Code
 - Render
 - PyQt5
 
@@ -108,7 +100,6 @@ I enjoy creating Telegram bots, Mini Apps, web applications and exploring new te
 An anime platform built with Python and Telegram technologies.
 
 **Features:**
-
 - Anime catalog and search
 - Genre filtering
 - Random anime selection
@@ -119,7 +110,9 @@ An anime platform built with Python and Telegram technologies.
 - Telegram video delivery
 - Custom Telegram Mini App
 
-[![OPEN ANIDOOM](https://img.shields.io/badge/OPEN_ANIDOOM_BOT-00ff9d?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/anidoom_bot)
+<div align="left">
+<a href="https://t.me/anidoom_bot"><img src="https://img.shields.io/badge/OPEN_ANIDOOM_BOT-00ff9d?style=for-the-badge&logo=telegram&logoColor=black"/></a>
+</div>
 
 ### 🎭 MAFIA MINI APP
 
@@ -128,7 +121,6 @@ An anime platform built with Python and Telegram technologies.
 An Uzbek-themed Mafia game experience.
 
 **Features:**
-
 - Character cards
 - Different professions
 - Custom visual design
@@ -140,15 +132,10 @@ An Uzbek-themed Mafia game experience.
 ## `04` / GITHUB ANALYTICS
 
 <div align="center">
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sirojjiddin708&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9d&icon_color=00ff9d&text_color=ffffff&rank_icon=github"/>
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sirojjiddin708&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9d&text_color=ffffff"/>
-
-<br/>
-
+<br/><br/>
 <img width="70%" src="https://streak-stats.demolab.com?user=Sirojjiddin708&theme=dark&hide_border=true&background=0d1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d"/>
-
 </div>
 
 ---
@@ -156,9 +143,7 @@ An Uzbek-themed Mafia game experience.
 ## `05` / CONTRIBUTION GRAPH
 
 <div align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sirojjiddin708&bg_color=0d1117&color=00ff9d&line=00ff9d&point=ffffff&area=true&hide_border=true" width="100%"/>
-
 </div>
 
 ---
@@ -168,7 +153,7 @@ An Uzbek-themed Mafia game experience.
 ```text
 [+] Improving Python development skills
 [+] Building backend applications
-[+] Creating responsive frontend interfaces
+[+] Creating frontend interfaces
 [+] Developing Telegram Bots & Mini Apps
 [+] Learning software architecture
 ```
@@ -178,15 +163,9 @@ An Uzbek-themed Mafia game experience.
 ## `07` / CONNECT WITH ME
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff9d)](https://github.com/Sirojjiddin708)
-
-[![Telegram](https://img.shields.io/badge/ANIDOOM_BOT-0d1117?style=for-the-badge&logo=telegram&logoColor=00ff9d)](https://t.me/anidoom_bot)
-
-<br/>
-
-### `THINK • CODE • CREATE`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:020617&height=120&section=footer"/>
-
+<a href="https://github.com/Sirojjiddin708"><img src="https://img.shields.io/badge/GitHub-Sirojjiddin708-0d1117?style=for-the-badge&logo=github&logoColor=00ff9d"/></a>
+<a href="https://t.me/ergashevku"><img src="https://img.shields.io/badge/Telegram-@ergashevku-0d1117?style=for-the-badge&logo=telegram&logoColor=00ff9d"/></a>
+<br/><br/>
+<h3>THINK • CODE • CREATE</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:020617&height=110&section=footer" width="100%"/>
 </div>
